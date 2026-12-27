@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.biotela.ru/</loc></url>
+  <url><loc>https://www.biotela.ru</loc></url>
   <url><loc>https://www.biotela.ru/articles/autofagiya</loc></url>
   <url><loc>https://www.biotela.ru/articles/drugie-mutacii</loc></url>
   <url><loc>https://www.biotela.ru/articles/ferritin</loc></url>
@@ -34,22 +36,17 @@
   <url><loc>https://www.biotela.ru/clusters/gormony</loc></url>
   <url><loc>https://www.biotela.ru/clusters/zdorovie-zhkt</loc></url>
   <url><loc>https://www.biotela.ru/d-glukarat-kaltsiya</loc></url>
-  <url><loc>https://www.biotela.ru</loc></url>
+  <url><loc>https://www.biotela.ru/dostavka-i-oplata</loc></url>
   <url><loc>https://www.biotela.ru/inulin</loc></url>
   <url><loc>https://www.biotela.ru/kollagen</loc></url>
   <url><loc>https://www.biotela.ru/magnehelat</loc></url>
+  <url><loc>https://www.biotela.ru/oferta</loc></url>
   <url><loc>https://www.biotela.ru/q-10</loc></url>
   <url><loc>https://www.biotela.ru/safety</loc></url>
   <url><loc>https://www.biotela.ru/sindrom-zhilbera</loc></url>
-  <url><loc>https://www.biotela.ru/spisok-magazinov/fitomarket</loc></url>
-  <url><loc>https://www.biotela.ru/spisok-magazinov/https-apteka-ru-search-q-biotela</loc></url>
-  <url><loc>https://www.biotela.ru/spisok-magazinov/ozon</loc></url>
-  <url><loc>https://www.biotela.ru/spisok-magazinov/wildberries</loc></url>
-  <url><loc>https://www.biotela.ru/spisok-magazinov/yandexmarket</loc></url>
   <url><loc>https://www.biotela.ru/taurin</loc></url>
   <url><loc>https://www.biotela.ru/terms</loc></url>
-  <url><loc>https://www.biotela.ru/trash/delivery</loc></url>
   <url><loc>https://www.biotela.ru/triptofan1</loc></url>
   <url><loc>https://www.biotela.ru/ustalost</loc></url>
   <url><loc>https://www.biotela.ru/vitamin-d3</loc></url>
-<url><loc>https://www.biotela.ru/oferta</loc></url><url><loc>https://www.biotela.ru/dostavka-i-oplata</loc></url></urlset>
+</urlset>

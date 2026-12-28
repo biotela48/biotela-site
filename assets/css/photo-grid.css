@@ -1,0 +1,67 @@
+/* Homepage dimensions follow the width of the two-column catalogue. */
+@media(min-width:992px){
+ .biotela-home .navbar-2.w-nav{height:clamp(78px,6.8vw,108px)}
+ .biotela-home .new-navbar-container{width:91.6%;max-width:1452px;padding:0}
+ .biotela-home .navbar-2 .brand{width:14.5%;max-width:210px}
+ .biotela-home .brand img{width:100%}
+ .biotela-home .navbar-2 :is(.new-navbar-link,.w-dropdown-toggle,.cta-catalog-button){font-size:clamp(15px,1.44vw,23px)}
+ .biotela-home .navbar-2 .nav-menu-2{gap:clamp(4px,1.75vw,28px)}
+ .biotela-home .navbar-2 .cta-catalog-button{padding:min(1vw,16px) min(1.6vw,26px);border-radius:14px;line-height:1.35}
+ .biotela-home .navbar-2 .cta-catalog-button:before{width:1.1em;height:1.1em}
+}
+.biotela-home .main-hero{
+ background-image:linear-gradient(180deg,#00cffe8c,#00e9ff9c),url('/assets/img/5fae3fb4d53bfbbb236716a2_main-hero.jpg');
+ padding:clamp(108px,10.2vw,162px) 0 70px;
+}
+.biotela-home .main-hero .main-products{width:91.6%;max-width:1452px;gap:min(1.46vw,23px)}
+.biotela-home .main-products .main-product-wrap{width:calc(50% - min(.73vw,11.5px))}
+.main-products .main-product-wrap .tile{height:52cqw;border-radius:3cqw;isolation:isolate;color:#0b182c}
+.main-products .tile .main-item-content{width:41%;max-width:none;margin-left:4.7%;padding:0;font-size:3.47cqw;letter-spacing:-.03em;line-height:1.27}
+.main-products .tile .main-item-content h3{font-size:5.74cqw;font-weight:780;line-height:1.1;letter-spacing:-.044em;margin:0 0 3.2cqw;white-space:nowrap}
+.main-products .tile.t9 .main-item-content h3{white-space:normal}
+.main-products .tile .arr-link.al-product{margin-top:6cqw;font-size:3.52cqw;line-height:1.2;color:#007abd;letter-spacing:-.015em}
+.tile .product-arr{width:4cqw}
+.tile .scenery,.tile .family,.tile .orchard,.tile .jar{position:absolute;max-width:none;pointer-events:none}
+.tile .scenery{width:52%;height:100%;left:37%;top:0;background:url('/assets/img/meadow.webp') 0 0/200% 200% no-repeat;mask-image:radial-gradient(ellipse closest-side,#000 52%,#000e 67%,#0006 86%,transparent 100%)}
+.tile:is(.t4,.t5,.t6,.t7) .scenery{background-image:url('/assets/img/wellness.webp')}
+.tile:is(.t1,.t5) .scenery{background-position:100% 0}
+.tile:is(.t2,.t6) .scenery{background-position:0 100%}
+.tile:is(.t3,.t7) .scenery{background-position:100% 100%}
+.tile .jar{z-index:1;right:18%;transform:translateX(50%);height:81%;top:13%;filter:drop-shadow(0 1.2cqw 1cqw #10213c1f)}
+.t0 .jar{height:100%;top:2%}
+.t1 .jar{height:130%;top:-15%;clip-path:polygon(36.5% 22.6%,40% 21.8%,50% 21.5%,60% 21.8%,63.5% 22.6%,63.5% 30%,62% 31%,62% 33%,66% 34.6%,67.5% 36.5%,68% 39%,68% 78%,67% 81%,62% 83%,49% 84%,23% 86%,23% 78%,32% 78%,32% 39%,32.5% 36.5%,34% 34.6%,38% 33%,38% 31%,36.5% 30%)}
+.t5 .jar{height:97%;top:2%;right:17%}
+.t9 .jar{height:130%;top:-15%}
+.tile .family{height:93%;top:3%;left:35%;mask-image:linear-gradient(black 74%,transparent 99%);background:radial-gradient(ellipse closest-side,#c1e6ff, transparent)}
+.tile .orchard{height:96%;top:2%;left:34%;mask-image:radial-gradient(ellipse closest-side,black 63%,transparent)}
+.main-products .tile:is(.t2,.t3,.t4,.t5,.t6,.t7,.t8,.t9) .main-item-content{width:36%}
+@media(max-width:991px){
+ .biotela-home .main-hero{padding-top:18px}
+ .biotela-home .main-hero .main-products{width:96%;gap:12px}
+ .biotela-home .main-products .main-product-wrap{width:calc(50% - 6px)}
+}
+@media(max-width:767px){
+ .biotela-home .main-hero .main-products{width:94%;max-width:580px}
+ .biotela-home .main-products .main-product-wrap{width:100%}
+}
+.tile.t0 .scenery{left:42%;width:48%}
+.tile.t1 .scenery{left:39%}
+.tile.t3 .scenery,.tile.t7 .scenery{
+ left:39%;top:3%;height:94%;
+ mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,black 60%,#000b 77%,transparent 98%),radial-gradient(ellipse 24% 31% at 34% 24%,black 43%,transparent 74%);
+ mask-composite:add;
+}
+.tile.t3 .scenery{left:41%;width:50%}
+.tile.t3 .main-item-content>div:first-of-type{max-width:31cqw}
+.tile.t8 .family{left:37%}
+.tile.t1 .jar{mask-image:linear-gradient(to bottom,black 83%,transparent 85%),linear-gradient(to right,transparent 24%,black 27%);mask-composite:intersect}
+.tile.t5 .jar{right:20%;height:92%;top:4%}
+.tile.t2 .scenery{left:39%}
+@media(max-width:767px){
+ .main-products .tile .main-item-content,.main-products .tile .arr-link.al-product{font-size:max(3.55cqw,12px)}
+ .main-products .main-product-wrap .tile{height:max(54cqw,174px)}
+ .main-products .tile.t0 .main-item-content{width:44%}
+ .tile.t0 .scenery{left:45%}
+ .tile.t0 .jar{height:94%;top:5%}
+ .tile.t5 .main-item-content>div:first-of-type{font-size:3.6cqw}
+}

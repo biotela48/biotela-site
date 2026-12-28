@@ -10846,3 +10846,126 @@ html.w-mod-js [data-ix="fish-wait-load"] {
     overflow: visible;
   }
 }
+
+/* BioTela navigation */
+.navbar-2.w-nav{background:white!important;box-shadow:0 3px 18px #0635571a;height:78px;z-index:999}
+.navbar-2 .new-navbar-link,.navbar-2 .w-dropdown-toggle{color:#10213c;font-size:16px;font-weight:700}
+.navbar-2 .new-navbar-link:hover,.navbar-2 .w-dropdown-toggle:hover{color:#0078bd}
+.navbar-2 .cta-catalog-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:#007bc4;border-radius:12px;padding:12px 21px;font-weight:700;font-size:16px;color:white}
+.navbar-2 .cta-catalog-button:before{content:"";width:7px;height:7px;box-sizing:border-box;border:2px solid;border-radius:2px;margin:0 9px 9px 0;box-shadow:9px 0 white,0 9px white,9px 9px white}
+.navbar-2 .cta-catalog-button:hover{background:#005e9c}
+.navbar-2 .items-dropdown-toggle{padding-right:22px}
+.navbar-2 .icon-2{display:block}
+.navbar-2 .w-icon-dropdown-toggle{font-size:13px}
+.navbar-2 .w-dropdown-list{background:white;border-radius:0 0 16px 16px}
+@media(min-width:992px){
+ .navbar-2 .nav-menu-2{gap:clamp(5px,1.6vw,24px)}
+ .navbar-2 .brand{max-width:145px}
+ .navbar-2 .w-dropdown-toggle .new-navbar-link{padding:0}
+}
+@media(max-width:991px){
+ .navbar-2.w-nav{height:64px}
+ .navbar-2 .nav-menu-2{background:white;overflow:auto;max-height:calc(100dvh - 64px);padding:10px 20px 24px}
+ .navbar-2 .nav-menu-2>a.new-navbar-link{padding:14px 10px}
+ .navbar-2 .menu-button-2{color:#0675ab;border-radius:10px;padding:10px;background:#edf8ff}
+ .navbar-2 .cta-catalog-button{margin:10px 0;width:100%}
+}
+/* Homepage */
+.bt-accessible{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.main-hero{padding:98px 14px 70px}
+.main-products{gap:20px;max-width:1180px}
+.main-products .main-product-wrap{width:calc(50% - 10px);padding:0;container-type:inline-size}
+.main-product-wrap .main-product-item{height:56cqw;border-radius:17px;padding:0;align-items:center;color:#0d203a;box-shadow:0 7px 22px #08476817}
+.main-product-wrap .main-item-content{width:43%;max-width:none;padding:0;margin-left:5%;font-size:3.22cqw;font-weight:500;line-height:1.42;z-index:4}
+.main-product-wrap .main-item-content h3{font-size:4.65cqw;line-height:1.12;letter-spacing:-.03em;margin:0 0 3.2cqw;font-weight:750;color:inherit}
+.main-product-wrap .arr-link.al-product{margin-top:5cqw;font-weight:700;font-size:3.25cqw;color:#0079c1}
+.main-product-wrap .d-glukarat-photo:not(.chaga){position:absolute;inset:auto 2% 5% auto;width:38%;height:80%;max-width:none;margin:0;padding:0}
+.main-product-wrap .d-glukarat-photo:not(.chaga) img{height:100%;width:100%;object-fit:contain}
+.main-product-wrap .product-bg{position:absolute;inset:2% 1% auto auto;width:57%;max-width:none;height:95%;mask-image:radial-gradient(ellipse closest-side,#000 66%,transparent 100%)}
+.main-product-wrap .product-bg img{width:100%;height:100%;margin:0;object-fit:contain}
+.main-product-wrap [href="/magnehelat"] .product-bg{background:radial-gradient(ellipse,#cceaff,white 72%);right:6%;mask-image:linear-gradient(black 74%,transparent 99%)}
+.main-product-wrap [href="/magnehelat"] .product-bg img{mask-image:linear-gradient(black 76%,transparent 98%)}
+.main-product-wrap .apple{position:absolute;left:34%;top:3%;height:94%;mask-image:linear-gradient(90deg,transparent,#000 23%)}
+.main-product-wrap .glucarate{position:absolute;height:129%;max-width:none;right:-15%;bottom:-17%}
+.q-pair{position:absolute;inset:0 0 0 40%;overflow:hidden;background:radial-gradient(ellipse 49% 45% at 52% 47%,#ffd486,transparent)}
+.q-pair img{position:absolute;max-width:none;height:127%;bottom:-14%;right:-31%;clip-path:polygon(35% 20%,65% 20%,65% 33%,69% 36%,69% 86%,23% 86%,23% 77%,32% 77%,32% 36%,35% 33%)}
+.q-pair img:first-child{height:105%;right:7%;bottom:-8%;clip-path:inset(20% 31% 16% 31%)}
+.q-pair img:last-child{mask-image:linear-gradient(90deg,transparent 23%,black 32%)}
+@media(max-width:991px){.main-hero{padding-top:82px}.main-products{gap:14px}.main-products .main-product-wrap{width:calc(50% - 7px)}}
+@media(max-width:767px){
+ .main-products{max-width:560px}
+ .main-products .main-product-wrap{width:100%}
+ .main-product-wrap .main-product-item{height:max(57cqw,184px);border-radius:13px}
+ .main-product-wrap .main-item-content,.main-product-wrap .arr-link.al-product{font-size:max(3.35cqw,13px)}
+ .main-product-wrap .main-item-content h3{font-size:max(4.7cqw,17px)}
+}
+/* Q10 */
+.q-showcase{max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:120px 24px 44px;color:#10213c}
+.q-info h1{font-size:clamp(36px,4.4vw,60px);line-height:1.08;letter-spacing:-.04em;margin:0 0 22px}
+.q-info h1 span{color:#e56609}
+.q-info p{font-size:19px;line-height:1.45}
+.q-packs,.q-views{display:flex;flex-wrap:wrap;gap:8px}
+.q-showcase button{background:#f1f7fa;border-radius:12px;font:inherit;font-weight:600;color:#174464;padding:13px 19px}
+.q-showcase button[aria-pressed=true]{color:white;background:#0077ba}
+.q-showcase button:hover{box-shadow:0 0 0 2px #56b5ed}
+.q-info .market-wrap{margin:32px 0 0;display:block;position:static;width:100%;max-width:none}
+.q-gallery{text-align:center;min-width:0}
+.q-gallery a{display:block;position:relative;overflow:hidden;height:clamp(300px,34vw,440px);cursor:zoom-in}
+.q-gallery img{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);max-width:none;height:148%}
+.q-views{justify-content:center;margin-top:12px}
+.q-views button{font-size:13px;padding:10px}
+@media(max-width:767px){
+ .q-showcase{display:flex;flex-direction:column;align-items:stretch;padding:92px 16px 28px;gap:16px;text-align:center}
+ .q-info{display:contents}
+ .q-info h1,.q-info p{margin:0}
+ .q-info p{font-size:16px}
+ .q-packs{justify-content:center}
+ .q-info .market-wrap{order:5;margin:10px 0 0}
+ .q-gallery a{height:min(78vw,360px)}
+ .q-views button{padding:8px;font-size:12px}
+}
+.q-showcase ~ .welcome-section .welcome-text{margin-top:0}
+.q-showcase ~ .welcome-section{padding-top:22px;border-top:1px solid #e1eef6}
+.navbar-2 .products-dropdown-label{font:inherit}
+.navbar-2 .icon-2{display:none}
+.navbar-2 .products-dropdown-label:after{content:"";display:inline-block;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 0 4px 12px}
+.navbar-2 .items-dropdown-toggle{padding-right:0}
+.navbar-2 .items-dropdown-list:not(.w--open),.navbar-2 .fatigue-dropdown-list:not(.w--open){display:none!important}
+.navbar-2 .items-dropdown-list.w--open{display:block!important;top:100%;max-height:calc(100dvh - 78px);box-shadow:0 12px 18px #0635571a}
+.navbar-2 .items-dropdown-list .dropdown-container{height:auto!important;width:100%!important;padding:0 30px}
+.navbar-2 .items-dropdown-list .dropdown-grid-items{display:grid;grid-template-columns:repeat(4,1fr);grid-template-areas:none;grid-template-rows:auto;gap:10px;margin:12px 0 25px}
+.navbar-2 .dropdown-grid-items a{display:flex;align-items:center;justify-content:center;flex-direction:row;position:static;grid-area:auto!important;height:auto;min-height:54px;padding:12px 8px;text-align:center;border-radius:10px;background:#f1f8fd;color:#0d3456;font-weight:600;font-size:15px;line-height:1.35;margin:0;width:100%;max-width:none}
+.navbar-2 .dropdown-grid-items a:hover{color:#006eae;background:#ddf1ff}
+.navbar-2 .dropdown-grid-items a img,.navbar-2 .dropdown-item-text{display:none}
+.navbar-2 .dropdown-item-heading{font:inherit;color:inherit;margin:0}
+.main-products .main-product-wrap [href="/triptofan1"] .product-bg{right:11%;mask-image:radial-gradient(ellipse closest-side,#000 76%,transparent 100%)}
+.main-products .main-product-wrap [href="/magnehelat"] .product-bg{right:10%;height:88%;top:4%}
+.main-products .main-product-wrap [href="/magnehelat"] .product-bg img{object-fit:contain}
+.main-product-wrap .apple{left:37%;height:89%;top:6%}
+.main-product-wrap .d-glukarat-card .main-item-content{width:39%}
+.q-pair img:last-child{clip-path:polygon(36.5% 22.6%,39% 22%,50% 21.3%,61% 22%,63.5% 22.6%,63.5% 30%,62% 31%,62% 33%,66% 34.6%,67.5% 36.5%,68% 39%,68% 78%,67% 81%,62% 83%,49% 84%,23% 86%,23% 78%,32% 78%,32% 39%,32.5% 36.5%,34% 34.6%,38% 33%,38% 31%,36.5% 30%)}
+.q-pair img:first-child{right:19%;clip-path:polygon(36.5% 22.6%,40% 21.8%,50% 21.5%,60% 21.8%,63.5% 22.6%,63.5% 31%,62% 33%,68% 36%,68% 83%,32% 83%,32% 39%,33% 36%,38% 33%,38% 31%,36.5% 30%)}
+@media(max-width:991px){
+ .navbar-2 .items-dropdown-list.w--open{position:static}
+ .navbar-2 .items-dropdown-list .dropdown-container{padding:0}
+ .navbar-2 .items-dropdown-list .dropdown-grid-items{grid-template-columns:repeat(2,1fr);gap:6px;margin:0 0 12px}
+ .navbar-2 .dropdown-grid-items a{font-size:13px;min-height:45px;padding:8px 4px}
+ .navbar-2 .w-dropdown-toggle{text-align:center}
+ .navbar-2 .w-dropdown{width:100%;padding:0}
+ .navbar-2 .fatigue-dropdown-list.w--open{position:static}
+}
+@media(max-width:767px){
+ .main-hero .main-products{width:100%;padding:0;margin-top:0!important}
+ .main-hero{padding:16px 12px 50px}
+ .main-product-wrap .main-product-item{height:59cqw}
+ .main-product-wrap .main-item-content,.main-product-wrap .arr-link.al-product{font-size:max(3.55cqw,12px)}
+}
+.navbar-2 .dropdown-grid-items a{box-shadow:none}
+.navbar-2 .dropdown-grid-items a[href="/sindrom-zhilbera"],.navbar-2 .dropdown-grid-items a[href="/ustalost"]{order:1;background:#effbf7;color:#10635c}
+@media(min-width:768px) and (max-width:991px){.main-hero .main-products{margin-top:0!important}.main-hero{padding-top:18px}}
+@media(max-width:991px){.navbar-2 .nav-menu-2{height:auto!important}}
+@media(max-width:991px){.hero-wrap .q-showcase{padding-top:36px}.main-hero .main-products{max-width:min(560px,calc(100vw - 24px))}}
+@media(min-width:768px) and (max-width:991px){.main-hero .main-products{width:100%;max-width:calc(100vw - 24px)}}
+.main-product-wrap [href="/magnehelat"] .main-item-content{width:38%}
+.navbar-2 .cta-catalog-button:before{width:18px;height:18px;border:0;margin:0;box-shadow:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='white' stroke-width='2'%3E%3Crect x='1' y='1' width='7' height='7' rx='1.5'/%3E%3Crect x='12' y='1' width='7' height='7' rx='1.5'/%3E%3Crect x='1' y='12' width='7' height='7' rx='1.5'/%3E%3Crect x='12' y='12' width='7' height='7' rx='1.5'/%3E%3C/svg%3E")}
+@media(min-width:768px) and (max-width:1060px){.fs-q-10 + .other-section .other-items-slider{margin-inline:24px;width:auto}}
